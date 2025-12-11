@@ -1,0 +1,17 @@
+@import './base.css';
+
+/* Ссылки и акценты — без цвета, только серые тона */
+a,
+.green {
+	text-decoration: none;
+	color: var(--color-heading); /* используем основной цвет заголовков */
+	transition: 0.3s;
+	padding: 3px;
+	border-radius: 2px;
+}
+
+@media (hover: hover) {
+	a:hover {
+		background-color: var(--color-border-hover); /* мягкий серый подсвет */
+	}
+}
